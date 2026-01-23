@@ -33,7 +33,6 @@ Eventra is a comprehensive, open-source platform designed to empower organizers 
 - **Backend API**: [https://eventra-backend-dgcae3etebbag8ft.centralindia-01.azurewebsites.net](https://eventra-backend-dgcae3etebbag8ft.centralindia-01.azurewebsites.net)
 - **API Documentation**: [Backend Swagger UI](https://eventra-backend-dgcae3etebbag8ft.centralindia-01.azurewebsites.net/swagger-ui.html)
 
-
 ## Project Insights
 
 <table align="center">
@@ -64,12 +63,14 @@ Eventra is a comprehensive, open-source platform designed to empower organizers 
 ## Features
 
 ### Core Functionality
+
 - **Event Creation & Management**: Easily create and customize events with rich details.
 - **User Authentication**: Secure JWT-based authentication with role-based access control.
 - **Admin & User Dashboards**: Personalized dashboards for seamless management and tracking.
 - **Real-time Analytics**: Track event performance and attendee engagement.
 
 ### Platform Features
+
 - **Hackathon Hub**: Specialized features for managing hackathons.
 - **Project Gallery**: Showcase community projects and foster collaboration.
 - **Community Leaderboards**: Gamify participation and recognize top contributors.
@@ -78,19 +79,20 @@ Eventra is a comprehensive, open-source platform designed to empower organizers 
 
 ## Tech Stack
 
-| Frontend | Backend | DevOps & Infrastructure |
-| :--- | :--- | :--- |
-| **React 18.2** | **Spring Boot 3.3.1** | **Git & GitHub** for Version Control |
-| **React Router** for Routing | **Java 17** | **Vercel** for Frontend Hosting |
-| **Framer Motion** for Animations | **Spring Security & JWT** | **Maven** for Build Automation |
-| **Tailwind CSS** (or CSS) for Styling | **MySQL & H2** Databases | **OpenAPI 3.0** for API Docs |
-| **Create React App** | **Spring Data JPA** | |
+| Frontend                              | Backend                   | DevOps & Infrastructure              |
+| :------------------------------------ | :------------------------ | :----------------------------------- |
+| **React 18.2**                        | **Spring Boot 3.3.1**     | **Git & GitHub** for Version Control |
+| **React Router** for Routing          | **Java 17**               | **Vercel** for Frontend Hosting      |
+| **Framer Motion** for Animations      | **Spring Security & JWT** | **Maven** for Build Automation       |
+| **Tailwind CSS** (or CSS) for Styling | **MySQL & H2** Databases  | **OpenAPI 3.0** for API Docs         |
+| **Create React App**                  | **Spring Data JPA**       |                                      |
 
 ## Getting Started
 
 Follow these steps to set up and run the frontend application on your local machine.
 
 ### Prerequisites
+
 - **Node.js**: Version 16.x or higher
 - **npm**: (usually comes with Node.js)
 - **Git**
@@ -98,12 +100,14 @@ Follow these steps to set up and run the frontend application on your local mach
 ### Installation & Setup
 
 1.  **Clone the Repository:**
+
     ```bash
     git clone https://github.com/SandeepVashishtha/Eventra.git
     cd Eventra
     ```
 
 2.  **Install Dependencies:**
+
     ```bash
     npm install
     ```
@@ -115,6 +119,7 @@ Follow these steps to set up and run the frontend application on your local mach
     # .env
     REACT_APP_API_URL=http://localhost:8080/api
     ```
+
     > **Note:** For the backend setup instructions, please refer to the [backend repository's README](https://github.com/SandeepVashishtha/Eventra-Backend).
 
 4.  **Run the Development Server:**
@@ -145,7 +150,7 @@ Follow these steps to enable Google Sign-In for the project:
      ```
 
 3. **Run the App**
-   - Install dependencies: `npm install`  
+   - Install dependencies: `npm install`
    - Start frontend: `npm start`
    - Go to Signup/Login page and you should see **Sign in with Google** button.
    - Test signing in with your Google account.
@@ -154,8 +159,8 @@ Follow these steps to enable Google Sign-In for the project:
    - Ensure your Google account allows OAuth for the given project.
    - For production, add your deployed domain in **Authorized JavaScript origins**.
 
-
 ## 🏗️ Project Structure
+
 ```
 The frontend codebase is organized to be scalable and maintainable.
 
@@ -194,6 +199,7 @@ This project is configured for easy deployment on **Vercel**.
 We welcome contributions from the community! To get started, please follow these guidelines.
 
 ### Development Workflow
+
 1.  **Fork** the repository.
 2.  **Create a new branch** for your feature or bug fix:
     ```bash
@@ -210,6 +216,7 @@ We welcome contributions from the community! To get started, please follow these
 5.  **Open a Pull Request** to the `main` branch of the original repository.
 
 ### Issue Assignment Policy
+
 - To ensure active development, issues are **automatically unassigned after 7 days** of inactivity.
 - To keep your assignment, please **open a draft Pull Request** within the 7-day period to show progress.
 - For more details, see our [Auto-unassign Documentation](.github/AUTO_UNASSIGN.md).
@@ -229,30 +236,24 @@ A huge thank you to everyone who has contributed to Eventra! Your efforts make t
 </p>
 
 ### Maintainers
+
 <table>
 <tr>
-<td align="center">
-<a href="https://github.com/sandeepvashishtha">
-  <img src="https://avatars.githubusercontent.com/u/64915843?v=4" height="140px" width="140px" alt="Sandeep">
-</a><br>
-<sub><b>Sandeep Vashishtha</b><br>
-<a href="https://www.linkedin.com/in/sandeepvashishtha/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="20" height="20" alt="LinkedIn"/>
-</a>
-</sub>
-</td>
-<td align="center">
-<a href="https://github.com/RhythmPahwa14">
-  <img src="https://avatars.githubusercontent.com/u/170720661?v=4" height="140px" width="140px" alt="Rhythm">
-</a><br>
-<sub><b>Rhythm</b><br>
-<a href="https://www.linkedin.com/in/rhythmpahwa14/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="20" height="20" alt="LinkedIn"/>
-</a>
-</sub>
-</td>
+<p align="center">
+  <a href="https://github.com/abhisek2004">
+    <img src="https://avatars.githubusercontent.com/u/abhisek2004?v=4" height="140px" width="140px" alt="Abhisek Panda">
+  </a>
+  <br>
+  <sub>
+    <b>Abhisek Panda</b><br>
+    <a href="https://www.linkedin.com/in/abhisekpanda2004/" target="_blank">
+      <img src="https://media.licdn.com/dms/image/v2/D5603AQEt0w-oAYvxwQ/profile-displayphoto-shrink_200_200/B56ZRHMs8YHoAY-/0/1736361301230?e=1770854400&v=beta&t=Oq8TSH_lSiCUSZ_KETw9C_PfqKFSjeWm8PvCYvfafec" width="20" height="20" alt="LinkedIn"/>
+    </a>
+  </sub>
+</p>
 </tr>
 </table>
 
 ---
+
 **Built with ❤️ by the Eventra Team**

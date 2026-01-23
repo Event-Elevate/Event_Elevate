@@ -273,8 +273,8 @@ Feel free to use, modify, and distribute.
 ## 📬 Contact
 
 👨‍💻 **Maintained by:** Abhisek Panda
-📧 Email: *[your-email@example.com](mailto:your-email@example.com)*
-🌐 GitHub: *[https://github.com/your-username](https://github.com/your-username)*
+📧 Email: *[officialdevelevate@gmail.com](mailto:officialdevelevate@gmail.com)*
+🌐 GitHub: *[https://github.com/abhisek2004](https://github.com/abhisek2004)*
 
 ---
 

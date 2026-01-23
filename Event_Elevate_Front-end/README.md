@@ -28,9 +28,9 @@ Eventra is a comprehensive, open-source platform designed to empower organizers 
 
 ## 🌐 Live Demo
 
-- **Frontend**: [https://eventra-psi.vercel.app/](https://eventra-psi.vercel.app/)
-- **Backend Repo**: https://github.com/SandeepVashishtha/Eventra-Backend
-- **Backend API**: [https://eventra-backend-dgcae3etebbag8ft.centralindia-01.azurewebsites.net](https://eventra-backend-dgcae3etebbag8ft.centralindia-01.azurewebsites.net)
+- **Frontend**: []()
+- **Backend Repo**: 
+- **Backend API**: [ ]( )
 - **API Documentation**: [Backend Swagger UI](https://eventra-backend-dgcae3etebbag8ft.centralindia-01.azurewebsites.net/swagger-ui.html)
 
 ## Project Insights
@@ -229,11 +229,6 @@ This project is licensed under the **Apache License 2.0**. See the [LICENSE](LIC
 
 A huge thank you to everyone who has contributed to Eventra! Your efforts make this project possible.
 
-<p align="left">
-  <a href="https://github.com/SandeepVashishtha/Eventra/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=SandeepVashishtha/Eventra" alt="Contributors" />
-  </a>
-</p>
 
 ### Maintainers
 
